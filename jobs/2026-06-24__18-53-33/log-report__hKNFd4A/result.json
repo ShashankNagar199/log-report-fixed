@@ -1,0 +1,108 @@
+{
+    "id": "fcc501f0-6f97-4d8c-be55-dd04a4cf2130",
+    "task_name": "dynamo/log-report",
+    "trial_name": "log-report__hKNFd4A",
+    "trial_uri": "file:///C:/Users/hp/Downloads/fix-task-broken/log-report/jobs/2026-06-24__18-53-33/log-report__hKNFd4A",
+    "task_id": {
+        "path": "."
+    },
+    "source": null,
+    "task_checksum": "d371f4d933e1dfd78057110c1fbb08fc5041f337b2dcde11cbf10db84af04f09",
+    "config": {
+        "task": {
+            "path": ".",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "log-report__hKNFd4A",
+        "trials_dir": "jobs\\2026-06-24__18-53-33",
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "oracle",
+            "import_path": null,
+            "model_name": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "env": {},
+            "mcp_servers": []
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "env": {},
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "env": {},
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "job_id": "50d10733-2b61-4dde-ab9b-383de4fb5efd"
+    },
+    "agent_info": {
+        "name": "oracle",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "exception_info": null,
+    "started_at": "2026-06-24T13:23:34.667055Z",
+    "finished_at": "2026-06-24T13:24:56.672487Z",
+    "environment_setup": {
+        "started_at": "2026-06-24T13:23:34.928089Z",
+        "finished_at": "2026-06-24T13:24:49.564828Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-06-24T13:24:49.564891Z",
+        "finished_at": "2026-06-24T13:24:49.564967Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-06-24T13:24:49.565070Z",
+        "finished_at": "2026-06-24T13:24:50.798345Z"
+    },
+    "verifier": {
+        "started_at": "2026-06-24T13:24:51.327409Z",
+        "finished_at": "2026-06-24T13:24:53.067833Z"
+    },
+    "step_results": null
+}

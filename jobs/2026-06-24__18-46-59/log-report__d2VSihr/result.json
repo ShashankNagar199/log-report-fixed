@@ -1,0 +1,93 @@
+{
+    "id": "7725afac-e23c-4387-8607-7f5c6f2ee1ff",
+    "task_name": "dynamo/log-report",
+    "trial_name": "log-report__d2VSihr",
+    "trial_uri": "file:///C:/Users/hp/Downloads/fix-task-broken/log-report/jobs/2026-06-24__18-46-59/log-report__d2VSihr",
+    "task_id": {
+        "path": "."
+    },
+    "source": null,
+    "task_checksum": "8666b416e3af55c3500695f5c97a8e27f6a6ce1fd1f01e900c505a02ef9004ff",
+    "config": {
+        "task": {
+            "path": ".",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "log-report__d2VSihr",
+        "trials_dir": "jobs\\2026-06-24__18-46-59",
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "oracle",
+            "import_path": null,
+            "model_name": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "env": {},
+            "mcp_servers": []
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "env": {},
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "env": {},
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "job_id": "36e012e7-ae98-4407-b9e0-c1b9a41d0403"
+    },
+    "agent_info": {
+        "name": "oracle",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": null,
+    "verifier_result": null,
+    "exception_info": {
+        "exception_type": "RuntimeError",
+        "exception_message": "Docker compose command failed for environment log-report. Command: docker compose --project-name log-report__d2vsihr --project-directory C:\\Users\\hp\\Downloads\\fix-task-broken\\log-report\\environment -f C:\\Users\\hp\\AppData\\Local\\Temp\\tmpzb5i9boi\\log-report__d2VSihr-docker-compose-resources.json -f C:\\Users\\hp\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\environments\\docker\\docker-compose-build.yaml -f C:\\Users\\hp\\AppData\\Local\\Temp\\tmpggss7ghu\\docker-compose-mounts.json build. Return code: 1. Stdout:  Image log-report__d2vsihr-main Building \n#1 [internal] load local bake definitions\n#1 reading from stdin 601B 0.0s done\n#1 DONE 0.0s\n\n#2 [internal] load build definition from Dockerfile\n#2 transferring dockerfile:\n#2 transferring dockerfile: 270B 0.1s done\n#2 DONE 2.8s\n\n#3 [internal] load metadata for docker.io/library/python:3.13-slim-bookworm@sha256:9e29d14f7c63f8f8df1547a9c4d656b3a0db4438f2d3d6b7b4e774fe43d04318\n#3 ...\n\n#4 [auth] library/python:pull token for registry-1.docker.io\n#4 DONE 0.0s\n\n#3 [internal] load metadata for docker.io/library/python:3.13-slim-bookworm@sha256:9e29d14f7c63f8f8df1547a9c4d656b3a0db4438f2d3d6b7b4e774fe43d04318\n#3 ERROR: docker.io/library/python:3.13-slim-bookworm@sha256:9e29d14f7c63f8f8df1547a9c4d656b3a0db4438f2d3d6b7b4e774fe43d04318: not found\n------\n > [internal] load metadata for docker.io/library/python:3.13-slim-bookworm@sha256:9e29d14f7c63f8f8df1547a9c4d656b3a0db4438f2d3d6b7b4e774fe43d04318:\n------\nDockerfile:1\n\n--------------------\n\n   1 | >>> FROM python:3.13-slim-bookworm@sha256:9e29d14f7c63f8f8df1547a9c4d656b3a0db4438f2d3d6b7b4e774fe43d04318\n\n   2 |     \n\n   3 |     RUN pip install --no-cache-dir \\\n\n--------------------\n\nfailed to solve: python:3.13-slim-bookworm@sha256:9e29d14f7c63f8f8df1547a9c4d656b3a0db4438f2d3d6b7b4e774fe43d04318: failed to resolve source metadata for docker.io/library/python:3.13-slim-bookworm@sha256:9e29d14f7c63f8f8df1547a9c4d656b3a0db4438f2d3d6b7b4e774fe43d04318: docker.io/library/python:3.13-slim-bookworm@sha256:9e29d14f7c63f8f8df1547a9c4d656b3a0db4438f2d3d6b7b4e774fe43d04318: not found\n\n\n\nView build details: docker-desktop://dashboard/build/default/default/ydb15ygvdrthvra5c7jm3ye4l\n\n. Stderr: None. ",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\hp\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\trial\\trial.py\", line 337, in run\n    await self._prepare()\n  File \"C:\\Users\\hp\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\trial\\trial.py\", line 364, in _prepare\n    await self._setup_agent_environment()\n  File \"C:\\Users\\hp\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\trial\\trial.py\", line 1031, in _setup_agent_environment\n    await self._start_agent_environment()\n  File \"C:\\Users\\hp\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\trial\\trial.py\", line 1037, in _start_agent_environment\n    await asyncio.wait_for(\n    ...<4 lines>...\n    )\n  File \"C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\tasks.py\", line 488, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"C:\\Users\\hp\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\environments\\docker\\docker.py\", line 600, in start\n    await self._run_docker_compose_command([\"build\"])\n  File \"C:\\Users\\hp\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\environments\\docker\\docker.py\", line 419, in _run_docker_compose_command\n    raise RuntimeError(\n    ...<5 lines>...\n    )\nRuntimeError: Docker compose command failed for environment log-report. Command: docker compose --project-name log-report__d2vsihr --project-directory C:\\Users\\hp\\Downloads\\fix-task-broken\\log-report\\environment -f C:\\Users\\hp\\AppData\\Local\\Temp\\tmpzb5i9boi\\log-report__d2VSihr-docker-compose-resources.json -f C:\\Users\\hp\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\environments\\docker\\docker-compose-build.yaml -f C:\\Users\\hp\\AppData\\Local\\Temp\\tmpggss7ghu\\docker-compose-mounts.json build. Return code: 1. Stdout:  Image log-report__d2vsihr-main Building \n#1 [internal] load local bake definitions\n#1 reading from stdin 601B 0.0s done\n#1 DONE 0.0s\n\n#2 [internal] load build definition from Dockerfile\n#2 transferring dockerfile:\n#2 transferring dockerfile: 270B 0.1s done\n#2 DONE 2.8s\n\n#3 [internal] load metadata for docker.io/library/python:3.13-slim-bookworm@sha256:9e29d14f7c63f8f8df1547a9c4d656b3a0db4438f2d3d6b7b4e774fe43d04318\n#3 ...\n\n#4 [auth] library/python:pull token for registry-1.docker.io\n#4 DONE 0.0s\n\n#3 [internal] load metadata for docker.io/library/python:3.13-slim-bookworm@sha256:9e29d14f7c63f8f8df1547a9c4d656b3a0db4438f2d3d6b7b4e774fe43d04318\n#3 ERROR: docker.io/library/python:3.13-slim-bookworm@sha256:9e29d14f7c63f8f8df1547a9c4d656b3a0db4438f2d3d6b7b4e774fe43d04318: not found\n------\n > [internal] load metadata for docker.io/library/python:3.13-slim-bookworm@sha256:9e29d14f7c63f8f8df1547a9c4d656b3a0db4438f2d3d6b7b4e774fe43d04318:\n------\nDockerfile:1\n\n--------------------\n\n   1 | >>> FROM python:3.13-slim-bookworm@sha256:9e29d14f7c63f8f8df1547a9c4d656b3a0db4438f2d3d6b7b4e774fe43d04318\n\n   2 |     \n\n   3 |     RUN pip install --no-cache-dir \\\n\n--------------------\n\nfailed to solve: python:3.13-slim-bookworm@sha256:9e29d14f7c63f8f8df1547a9c4d656b3a0db4438f2d3d6b7b4e774fe43d04318: failed to resolve source metadata for docker.io/library/python:3.13-slim-bookworm@sha256:9e29d14f7c63f8f8df1547a9c4d656b3a0db4438f2d3d6b7b4e774fe43d04318: docker.io/library/python:3.13-slim-bookworm@sha256:9e29d14f7c63f8f8df1547a9c4d656b3a0db4438f2d3d6b7b4e774fe43d04318: not found\n\n\n\nView build details: docker-desktop://dashboard/build/default/default/ydb15ygvdrthvra5c7jm3ye4l\n\n. Stderr: None. \n",
+        "occurred_at": "2026-06-24T18:47:54.316257"
+    },
+    "started_at": "2026-06-24T13:17:18.212888Z",
+    "finished_at": "2026-06-24T13:17:55.641397Z",
+    "environment_setup": {
+        "started_at": "2026-06-24T13:17:21.698539Z",
+        "finished_at": "2026-06-24T13:17:54.087099Z"
+    },
+    "agent_setup": null,
+    "agent_execution": null,
+    "verifier": null,
+    "step_results": null
+}
